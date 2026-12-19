@@ -1,0 +1,8 @@
+{
+  "section": "WireGuard",
+  "status.off": "Off",
+  "status.connected": "Connected",
+  "status.connecting": "Connecting…",
+  "status.disconnecting": "Disconnecting…",
+  "status.dns": "DNS %1"
+}

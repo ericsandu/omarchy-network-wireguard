@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "phantom.network",
+  "name": "Network + WireGuard",
+  "version": "1.0.0",
+  "author": "ericsandu",
+  "description": "Omarchy Wi-Fi panel with WireGuard tunnels built in: switch tunnels, see live traffic, and use the tunnel's own DNS server. Replaces the DNS provider row.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Network + WireGuard",
+    "description": "Omarchy Wi-Fi panel with WireGuard tunnels built in: switch tunnels, see live traffic, and use the tunnel's own DNS server. Replaces the DNS provider row.",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaults": {
+      "defaultDns": ""
+    },
+    "schema": [
+      {
+        "key": "defaultDns",
+        "type": "string",
+        "label": "Tunnel DNS servers",
+        "defaultValue": "",
+        "description": "Set on every WireGuard tunnel, in this order, e.g. 10.8.0.1, 192.168.1.1. Servers outside a tunnel's AllowedIPs are skipped for it. Empty leaves tunnel DNS alone."
+      }
+    ]
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.network"
+  },
+  "license": "MIT"
+}
